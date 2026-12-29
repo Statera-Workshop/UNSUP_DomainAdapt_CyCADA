@@ -1,0 +1,17 @@
+{
+ "name": "uab_cycada",
+ "group": "B11",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "target test accuracy (Crop36-C)",
+ "value": 0.1867,
+ "chance": 0.0387,
+ "first10_loss": 5.78041,
+ "last10_loss": 0.98574,
+ "gpu_h": 0.015,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 07:32",
+ "notes": "CyCADA (Hoffman et al. 2018) reduced: two generators S->T and T->S with cycle loss (weight 10) and GAN losses, semantic consistency (classifier on S->T crops keeps the source classifier's label, weight 1), then the task classifier on translated crops + feature-level DANN (lambda schedule); source 26716 / target 26716 crops; reference = source-only; 3000 steps; logged loss = translation (stage 1) / task + domain (stage 2) loss; seed 777"
+}
